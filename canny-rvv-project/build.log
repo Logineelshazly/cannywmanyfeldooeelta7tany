@@ -1,0 +1,2 @@
+mkdir -p build
+riscv64-linux-gnu-g++ -march=rv64gcv -mabi=lp64d -O3 -ftree-vectorize -std=c++17 -I./include src/main.cpp src/gaussian.cpp src/sobel.cpp src/magnitude.cpp src/rvv_magnitude.cpp src/rvv_gaussian.cpp src/image_io.cpp -o build/canny
